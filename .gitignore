@@ -1,0 +1,42 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebook/*backup*.ipynb
+
+# Testing and temporary files
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# Local editor settings
+.vscode/
+
+# Local datasets - do not publish until redistribution rights are confirmed
+/data/*.csv
+/notebook/*.csv
+
+# Power BI reports contain imported data
+*.pbix
+
+# Local backups
+/backup/
+
+# Generated images - review before public distribution
+/images/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
